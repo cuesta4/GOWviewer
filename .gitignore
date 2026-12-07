@@ -1,0 +1,9 @@
+/Build/
+/.vs/
+/out/
+*.user
+*.suo
+
+/texture_knowledge_base_offline/
+/texture_knowledge_base_offline_test/
+__pycache__/
